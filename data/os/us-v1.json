@@ -2,7 +2,7 @@
  "schema": "crypto-options-data/us-bundle@1",
  "source": "Finnhub free, Tiingo free",
  "run": {
-  "runAt": "2026-12-01T03:07:53.233Z",
+  "runAt": "2026-12-01T23:07:59.994Z",
   "failed": []
  },
  "earnings": {
@@ -10,15 +10,15 @@
    "from": "2026-11-30",
    "to": "2026-12-04"
   },
-  "updatedAt": "2026-12-01T03:07:53.233Z",
+  "updatedAt": "2026-12-01T23:07:59.994Z",
   "items": [
    {
     "symbol": "KR",
     "date": "2026-12-03",
     "hour": "bmo",
-    "epsEstimate": 1.1929,
+    "epsEstimate": 1.1953,
     "epsActual": null,
-    "revenueEstimate": 35595480374,
+    "revenueEstimate": 35596188499,
     "revenueActual": null,
     "quarters": 4,
     "beats": 1
@@ -28,9 +28,9 @@
     "date": "2026-12-01",
     "hour": "bmo",
     "epsEstimate": -0.0939,
-    "epsActual": null,
+    "epsActual": 0.016,
     "revenueEstimate": 33668882128,
-    "revenueActual": null,
+    "revenueActual": 33954604000,
     "quarters": 4,
     "beats": 4
    },
@@ -38,9 +38,9 @@
     "symbol": "CRM",
     "date": "2026-12-02",
     "hour": "amc",
-    "epsEstimate": 3.4717,
+    "epsEstimate": 3.4723,
     "epsActual": null,
-    "revenueEstimate": 11570800208,
+    "revenueEstimate": 11579922195,
     "revenueActual": null,
     "quarters": 4,
     "beats": 4
@@ -49,9 +49,9 @@
     "symbol": "DG",
     "date": "2026-12-03",
     "hour": "bmo",
-    "epsEstimate": 1.4558,
+    "epsEstimate": 1.4569,
     "epsActual": null,
-    "revenueEstimate": 11497899743,
+    "revenueEstimate": 11472686703,
     "revenueActual": null,
     "quarters": 4,
     "beats": 4
@@ -60,23 +60,34 @@
     "symbol": "M",
     "date": "2026-12-03",
     "hour": null,
-    "epsEstimate": -0.1762,
+    "epsEstimate": -0.1725,
     "epsActual": null,
-    "revenueEstimate": 4774926000,
+    "revenueEstimate": 4783341000,
     "revenueActual": null,
     "quarters": 4,
     "beats": 4
+   },
+   {
+    "symbol": "CHA",
+    "date": "2026-11-30",
+    "hour": "bmo",
+    "epsEstimate": 2.729,
+    "epsActual": 2.76,
+    "revenueEstimate": 3893160897,
+    "revenueActual": 4013031000,
+    "quarters": 4,
+    "beats": 2
    },
    {
     "symbol": "MRVL",
     "date": "2026-12-01",
     "hour": "amc",
     "epsEstimate": 1.1133,
-    "epsActual": null,
+    "epsActual": 1.11,
     "revenueEstimate": 3220033175,
-    "revenueActual": null,
+    "revenueActual": 3155200000,
     "quarters": 4,
-    "beats": 1
+    "beats": 0
    },
    {
     "symbol": "HRL",
@@ -84,7 +95,7 @@
     "hour": "bmo",
     "epsEstimate": 0.376,
     "epsActual": null,
-    "revenueEstimate": 3170616815,
+    "revenueEstimate": 3159275960,
     "revenueActual": null,
     "quarters": 4,
     "beats": 4
@@ -93,9 +104,9 @@
     "symbol": "ULTA",
     "date": "2026-12-03",
     "hour": "amc",
-    "epsEstimate": 5.7471,
+    "epsEstimate": 5.7928,
     "epsActual": null,
-    "revenueEstimate": 3054090079,
+    "revenueEstimate": 3063486829,
     "revenueActual": null,
     "quarters": 4,
     "beats": 3
@@ -107,17 +118,6 @@
     "epsEstimate": 2.6763,
     "epsActual": null,
     "revenueEstimate": 2282062134,
-    "revenueActual": null,
-    "quarters": 4,
-    "beats": 4
-   },
-   {
-    "symbol": "NTAP",
-    "date": "2026-12-01",
-    "hour": "amc",
-    "epsEstimate": 2.6603,
-    "epsActual": null,
-    "revenueEstimate": 2147955004,
     "revenueActual": null,
     "quarters": 4,
     "beats": 4
