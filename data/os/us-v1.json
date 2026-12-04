@@ -2,7 +2,7 @@
  "schema": "crypto-options-data/us-bundle@1",
  "source": "Finnhub free, Tiingo free",
  "run": {
-  "runAt": "2026-12-02T22:00:17.096Z",
+  "runAt": "2026-12-04T01:27:37.079Z",
   "failed": []
  },
  "earnings": {
@@ -10,18 +10,18 @@
    "from": "2026-11-30",
    "to": "2026-12-04"
   },
-  "updatedAt": "2026-12-02T22:00:17.096Z",
+  "updatedAt": "2026-12-04T01:27:37.079Z",
   "items": [
    {
     "symbol": "KR",
     "date": "2026-12-03",
     "hour": "bmo",
     "epsEstimate": 1.1953,
-    "epsActual": null,
+    "epsActual": 1.23,
     "revenueEstimate": 35596188499,
-    "revenueActual": null,
+    "revenueActual": 34874000000,
     "quarters": 4,
-    "beats": 1
+    "beats": 2
    },
    {
     "symbol": "NIO",
@@ -39,9 +39,9 @@
     "date": "2026-12-02",
     "hour": "amc",
     "epsEstimate": 3.4723,
-    "epsActual": null,
+    "epsActual": 4.14,
     "revenueEstimate": 11579922195,
-    "revenueActual": null,
+    "revenueActual": 11630000000,
     "quarters": 4,
     "beats": 4
    },
@@ -50,9 +50,9 @@
     "date": "2026-12-03",
     "hour": "bmo",
     "epsEstimate": 1.4569,
-    "epsActual": null,
+    "epsActual": 1.49,
     "revenueEstimate": 11472686703,
-    "revenueActual": null,
+    "revenueActual": 11132530000,
     "quarters": 4,
     "beats": 4
    },
@@ -94,20 +94,20 @@
     "date": "2026-12-03",
     "hour": "bmo",
     "epsEstimate": 0.376,
-    "epsActual": null,
+    "epsActual": 0.33,
     "revenueEstimate": 3159275960,
-    "revenueActual": null,
+    "revenueActual": 3101940000,
     "quarters": 4,
-    "beats": 4
+    "beats": 3
    },
    {
     "symbol": "ULTA",
     "date": "2026-12-03",
     "hour": "amc",
     "epsEstimate": 5.7928,
-    "epsActual": null,
+    "epsActual": 5.9,
     "revenueEstimate": 3063486829,
-    "revenueActual": null,
+    "revenueActual": 3081490000,
     "quarters": 4,
     "beats": 3
    },
@@ -125,125 +125,125 @@
   ]
  },
  "bio": {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "xbi": {
-   "asOf": "2026-12-02",
-   "close": 164.29,
-   "r1w": 4.76,
-   "r1m": 8.05,
-   "r3m": -0.65
+   "asOf": "2026-12-03",
+   "close": 164.62,
+   "r1w": 5.12,
+   "r1m": 6.23,
+   "r3m": 0.15
   },
   "spy": {
-   "asOf": "2026-12-02",
-   "close": 738.86,
-   "r1w": 2.79,
-   "r1m": -1.76,
-   "r3m": -3.2
+   "asOf": "2026-12-03",
+   "close": 739.18,
+   "r1w": 3.14,
+   "r1m": -2.01,
+   "r3m": -4.16
   },
   "relative": {
-   "r1w": 1.97,
-   "r1m": 9.81,
-   "r3m": 2.55
+   "r1w": 1.98,
+   "r1m": 8.24,
+   "r3m": 4.31
   },
   "stocks": [
    {
     "symbol": "PEPG",
-    "asOf": "2026-12-01",
-    "close": 4.35,
-    "r1w": 15.38,
-    "r1m": 84.32,
-    "r3m": 39.42
-   },
-   {
-    "symbol": "IMVT",
-    "asOf": "2026-12-01",
-    "close": 38.15,
-    "r1w": 14.77,
-    "r1m": 30.79,
-    "r3m": -4.39
+    "asOf": "2026-12-03",
+    "close": 4.2,
+    "r1w": 1.45,
+    "r1m": 70.73,
+    "r3m": 32.08
    },
    {
     "symbol": "LQDA",
-    "asOf": "2026-12-01",
-    "close": 58.77,
-    "r1w": 5.83,
-    "r1m": 30.43,
-    "r3m": -12.17
+    "asOf": "2026-12-03",
+    "close": 60.91,
+    "r1w": 8.23,
+    "r1m": 44.34,
+    "r3m": -11.25
+   },
+   {
+    "symbol": "IMVT",
+    "asOf": "2026-12-03",
+    "close": 39.04,
+    "r1w": 9.02,
+    "r1m": 34.44,
+    "r3m": -0.2
    },
    {
     "symbol": "RZLT",
-    "asOf": "2026-12-02",
-    "close": 4.8,
-    "r1w": 6.9,
-    "r1m": 23.71,
-    "r3m": 5.26
-   },
-   {
-    "symbol": "XENE",
-    "asOf": "2026-12-02",
-    "close": 41.31,
-    "r1w": 1.97,
-    "r1m": 9.81,
-    "r3m": -31.33
-   },
-   {
-    "symbol": "ABVX",
-    "asOf": "2026-12-02",
-    "close": 86.23,
-    "r1w": 11.11,
-    "r1m": 1.55,
-    "r3m": -22.37
-   },
-   {
-    "symbol": "GMAB",
-    "asOf": "2026-12-01",
-    "close": 57.21,
-    "r1w": 7.6,
-    "r1m": 0.26,
-    "r3m": 71.85
+    "asOf": "2026-12-03",
+    "close": 4.72,
+    "r1w": 3.06,
+    "r1m": 17.71,
+    "r3m": 3.96
    },
    {
     "symbol": "MDGL",
-    "asOf": "2026-12-01",
-    "close": 425.2,
-    "r1w": 6.6,
-    "r1m": -1.2,
-    "r3m": -21.07
+    "asOf": "2026-12-03",
+    "close": 452.89,
+    "r1w": 5.38,
+    "r1m": 14.27,
+    "r3m": -16.53
    },
    {
-    "symbol": "VIR",
-    "asOf": "2026-12-02",
-    "close": 10.19,
-    "r1w": 6.48,
-    "r1m": -7.36,
-    "r3m": -11.39
+    "symbol": "XENE",
+    "asOf": "2026-12-03",
+    "close": 41.66,
+    "r1w": 2.74,
+    "r1m": 8.97,
+    "r3m": -31.03
+   },
+   {
+    "symbol": "GMAB",
+    "asOf": "2026-12-03",
+    "close": 59.94,
+    "r1w": 5.53,
+    "r1m": 7.96,
+    "r3m": 74.19
+   },
+   {
+    "symbol": "NVO",
+    "asOf": "2026-12-03",
+    "close": 41.58,
+    "r1w": 1.49,
+    "r1m": 3.46,
+    "r3m": -12.48
    },
    {
     "symbol": "HELP",
-    "asOf": "2026-12-01",
-    "close": 9.04,
-    "r1w": 43.49,
-    "r1m": -14.68,
-    "r3m": -22.07
+    "asOf": "2026-12-03",
+    "close": 8.38,
+    "r1w": 3.08,
+    "r1m": -7.2,
+    "r3m": -28.8
    },
    {
-    "symbol": "PCVX",
-    "asOf": "2026-12-01",
-    "close": 50,
-    "r1w": -12.13,
-    "r1m": -19.39,
-    "r3m": -17.78
+    "symbol": "VIR",
+    "asOf": "2026-12-03",
+    "close": 10.21,
+    "r1w": 4.08,
+    "r1m": -9,
+    "r3m": -10.83
+   },
+   {
+    "symbol": "ABVX",
+    "asOf": "2026-12-03",
+    "close": 80.06,
+    "r1w": -4.75,
+    "r1m": -9.75,
+    "r3m": -29.79
    },
    {
     "symbol": "DERM",
-    "asOf": "2026-12-02",
-    "close": 3.55,
-    "r1w": 2.01,
-    "r1m": -25.89,
-    "r3m": -54.31
+    "asOf": "2026-12-03",
+    "close": 3.49,
+    "r1w": 1.16,
+    "r1m": -24.78,
+    "r3m": -55.82
    }
   ],
   "listSource": "trillion",
-  "updatedAt": "2026-12-02T22:00:17.096Z"
+  "updatedAt": "2026-12-04T01:27:37.079Z"
  }
 }
