@@ -2,122 +2,122 @@
  "schema": "crypto-options-data/us-bundle@1",
  "source": "Finnhub free, Tiingo free",
  "run": {
-  "runAt": "2026-12-04T23:30:26.692Z",
+  "runAt": "2026-12-05T08:24:36.938Z",
   "failed": []
  },
  "earnings": {
   "week": {
-   "from": "2026-11-30",
-   "to": "2026-12-04"
+   "from": "2026-12-07",
+   "to": "2026-12-11"
   },
-  "updatedAt": "2026-12-04T23:30:26.692Z",
+  "updatedAt": "2026-12-05T08:24:36.938Z",
   "items": [
    {
-    "symbol": "KR",
-    "date": "2026-12-03",
-    "hour": "bmo",
-    "epsEstimate": 1.1953,
-    "epsActual": 1.23,
-    "revenueEstimate": 35596188499,
-    "revenueActual": 34874000000,
+    "symbol": "COST",
+    "date": "2026-12-10",
+    "hour": "amc",
+    "epsEstimate": 5.0201,
+    "epsActual": null,
+    "revenueEstimate": 75976096176,
+    "revenueActual": null,
+    "quarters": 4,
+    "beats": 1
+   },
+   {
+    "symbol": "AVGO",
+    "date": "2026-12-09",
+    "hour": "amc",
+    "epsEstimate": 3.8908,
+    "epsActual": null,
+    "revenueEstimate": 35587977826,
+    "revenueActual": null,
     "quarters": 4,
     "beats": 2
    },
    {
-    "symbol": "NIO",
-    "date": "2026-12-01",
+    "symbol": "UNFI",
+    "date": "2026-12-08",
     "hour": "bmo",
-    "epsEstimate": -0.0939,
-    "epsActual": 0.016,
-    "revenueEstimate": 33668882128,
-    "revenueActual": 33954604000,
-    "quarters": 4,
-    "beats": 4
-   },
-   {
-    "symbol": "CRM",
-    "date": "2026-12-02",
-    "hour": "amc",
-    "epsEstimate": 3.4723,
-    "epsActual": 4.14,
-    "revenueEstimate": 11579922195,
-    "revenueActual": 11630000000,
-    "quarters": 4,
-    "beats": 4
-   },
-   {
-    "symbol": "DG",
-    "date": "2026-12-03",
-    "hour": "bmo",
-    "epsEstimate": 1.4569,
-    "epsActual": 1.49,
-    "revenueEstimate": 11472686703,
-    "revenueActual": 11132530000,
-    "quarters": 4,
-    "beats": 4
-   },
-   {
-    "symbol": "M",
-    "date": "2026-12-03",
-    "hour": null,
-    "epsEstimate": -0.1725,
+    "epsEstimate": 0.6949,
     "epsActual": null,
-    "revenueEstimate": 4783341000,
+    "revenueEstimate": 7957435364,
+    "revenueActual": null,
+    "quarters": 4,
+    "beats": 3
+   },
+   {
+    "symbol": "ADBE",
+    "date": "2026-12-09",
+    "hour": "amc",
+    "epsEstimate": 6.4551,
+    "epsActual": null,
+    "revenueEstimate": 6965492239,
+    "revenueActual": null,
+    "quarters": 4,
+    "beats": 2
+   },
+   {
+    "symbol": "CASY",
+    "date": "2026-12-08",
+    "hour": "amc",
+    "epsEstimate": 5.9642,
+    "epsActual": null,
+    "revenueEstimate": 5675425574,
     "revenueActual": null,
     "quarters": 4,
     "beats": 4
    },
    {
-    "symbol": "CHA",
-    "date": "2026-11-30",
+    "symbol": "AZO",
+    "date": "2026-12-08",
     "hour": "bmo",
-    "epsEstimate": 2.729,
-    "epsActual": 2.76,
-    "revenueEstimate": 3893160897,
-    "revenueActual": 4013031000,
-    "quarters": 4,
-    "beats": 3
-   },
-   {
-    "symbol": "MRVL",
-    "date": "2026-12-01",
-    "hour": "amc",
-    "epsEstimate": 1.1133,
-    "epsActual": 1.11,
-    "revenueEstimate": 3220033175,
-    "revenueActual": 3155200000,
-    "quarters": 4,
-    "beats": 0
-   },
-   {
-    "symbol": "HRL",
-    "date": "2026-12-03",
-    "hour": "bmo",
-    "epsEstimate": 0.376,
-    "epsActual": 0.33,
-    "revenueEstimate": 3159275960,
-    "revenueActual": 3101940000,
-    "quarters": 4,
-    "beats": 3
-   },
-   {
-    "symbol": "ULTA",
-    "date": "2026-12-03",
-    "hour": "amc",
-    "epsEstimate": 5.7928,
-    "epsActual": 5.9,
-    "revenueEstimate": 3063486829,
-    "revenueActual": 3081490000,
-    "quarters": 4,
-    "beats": 3
-   },
-   {
-    "symbol": "PVH",
-    "date": "2026-12-01",
-    "hour": null,
-    "epsEstimate": 2.6763,
+    "epsEstimate": 35.58,
     "epsActual": null,
-    "revenueEstimate": 2282062134,
+    "revenueEstimate": 4991924161,
+    "revenueActual": null,
+    "quarters": 4,
+    "beats": 3
+   },
+   {
+    "symbol": "TOL",
+    "date": "2026-12-07",
+    "hour": "amc",
+    "epsEstimate": 4.9526,
+    "epsActual": null,
+    "revenueEstimate": 3550402904,
+    "revenueActual": null,
+    "quarters": 4,
+    "beats": 3
+   },
+   {
+    "symbol": "CHWY",
+    "date": "2026-12-09",
+    "hour": "bmo",
+    "epsEstimate": 0.1893,
+    "epsActual": null,
+    "revenueEstimate": 3408179529,
+    "revenueActual": null,
+    "quarters": 4,
+    "beats": 2
+   },
+   {
+    "symbol": "SUNB",
+    "date": "2026-12-08",
+    "hour": "bmo",
+    "epsEstimate": 1.2981,
+    "epsActual": null,
+    "revenueEstimate": 3297254376,
+    "revenueActual": null,
+    "quarters": 2,
+    "beats": 1
+   },
+   {
+    "symbol": "SNPS",
+    "date": "2026-12-08",
+    "hour": "amc",
+    "epsEstimate": 4.2059,
+    "epsActual": null,
+    "revenueEstimate": 2609825611,
     "revenueActual": null,
     "quarters": 4,
     "beats": 4
@@ -125,125 +125,125 @@
   ]
  },
  "bio": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "xbi": {
-   "asOf": "2026-12-03",
-   "close": 164.62,
-   "r1w": 5.12,
-   "r1m": 6.23,
-   "r3m": 0.15
+   "asOf": "2026-12-04",
+   "close": 164.49,
+   "r1w": 3.78,
+   "r1m": 3.39,
+   "r3m": 0.42
   },
   "spy": {
-   "asOf": "2026-12-03",
-   "close": 739.18,
-   "r1w": 3.14,
-   "r1m": -2.01,
-   "r3m": -4.16
+   "asOf": "2026-12-04",
+   "close": 728.08,
+   "r1w": -0.03,
+   "r1m": -5.05,
+   "r3m": -5.23
   },
   "relative": {
-   "r1w": 1.98,
-   "r1m": 8.24,
-   "r3m": 4.31
+   "r1w": 3.81,
+   "r1m": 8.44,
+   "r3m": 5.65
   },
   "stocks": [
    {
     "symbol": "PEPG",
-    "asOf": "2026-12-03",
-    "close": 4.2,
-    "r1w": 1.45,
-    "r1m": 70.73,
-    "r3m": 32.08
+    "asOf": "2026-12-04",
+    "close": 4.43,
+    "r1w": 4.6,
+    "r1m": 81.02,
+    "r3m": 42.6
    },
    {
     "symbol": "LQDA",
-    "asOf": "2026-12-03",
-    "close": 60.91,
-    "r1w": 8.23,
-    "r1m": 44.34,
-    "r3m": -11.25
+    "asOf": "2026-12-04",
+    "close": 61.45,
+    "r1w": 6.67,
+    "r1m": 29.7,
+    "r3m": -10.5
    },
    {
     "symbol": "IMVT",
-    "asOf": "2026-12-03",
-    "close": 39.04,
-    "r1w": 9.02,
-    "r1m": 34.44,
-    "r3m": -0.2
-   },
-   {
-    "symbol": "RZLT",
-    "asOf": "2026-12-03",
-    "close": 4.72,
-    "r1w": 3.06,
-    "r1m": 17.71,
-    "r3m": 3.96
+    "asOf": "2026-12-04",
+    "close": 37.71,
+    "r1w": 2.06,
+    "r1m": 26.12,
+    "r3m": -3.92
    },
    {
     "symbol": "MDGL",
-    "asOf": "2026-12-03",
-    "close": 452.89,
-    "r1w": 5.38,
-    "r1m": 14.27,
-    "r3m": -16.53
+    "asOf": "2026-12-04",
+    "close": 453.85,
+    "r1w": 5.29,
+    "r1m": 13.34,
+    "r3m": -16.12
+   },
+   {
+    "symbol": "RZLT",
+    "asOf": "2026-12-04",
+    "close": 4.41,
+    "r1w": -5.77,
+    "r1m": 11.36,
+    "r3m": -3.71
    },
    {
     "symbol": "XENE",
-    "asOf": "2026-12-03",
-    "close": 41.66,
-    "r1w": 2.74,
-    "r1m": 8.97,
-    "r3m": -31.03
+    "asOf": "2026-12-04",
+    "close": 41.49,
+    "r1w": 1.97,
+    "r1m": 5.87,
+    "r3m": -30.56
    },
    {
     "symbol": "GMAB",
-    "asOf": "2026-12-03",
-    "close": 59.94,
-    "r1w": 5.53,
-    "r1m": 7.96,
-    "r3m": 74.19
-   },
-   {
-    "symbol": "NVO",
-    "asOf": "2026-12-03",
-    "close": 41.58,
-    "r1w": 1.49,
-    "r1m": 3.46,
-    "r3m": -12.48
+    "asOf": "2026-12-04",
+    "close": 56.87,
+    "r1w": -1.52,
+    "r1m": 3.17,
+    "r3m": 69.26
    },
    {
     "symbol": "HELP",
-    "asOf": "2026-12-03",
-    "close": 8.38,
-    "r1w": 3.08,
-    "r1m": -7.2,
-    "r3m": -28.8
+    "asOf": "2026-12-04",
+    "close": 8.77,
+    "r1w": -3.94,
+    "r1m": 1.04,
+    "r3m": -28.23
    },
    {
-    "symbol": "VIR",
-    "asOf": "2026-12-03",
-    "close": 10.21,
-    "r1w": 4.08,
-    "r1m": -9,
-    "r3m": -10.83
+    "symbol": "NVO",
+    "asOf": "2026-12-04",
+    "close": 41.23,
+    "r1w": 0.39,
+    "r1m": -2.25,
+    "r3m": -11.52
    },
    {
     "symbol": "ABVX",
-    "asOf": "2026-12-03",
-    "close": 80.06,
-    "r1w": -4.75,
-    "r1m": -9.75,
-    "r3m": -29.79
+    "asOf": "2026-12-04",
+    "close": 79.26,
+    "r1w": -3.97,
+    "r1m": -11.43,
+    "r3m": -30.95
+   },
+   {
+    "symbol": "VIR",
+    "asOf": "2026-12-04",
+    "close": 10.14,
+    "r1w": 1.81,
+    "r1m": -13.85,
+    "r3m": -10.94
    },
    {
     "symbol": "DERM",
-    "asOf": "2026-12-03",
-    "close": 3.49,
-    "r1w": 1.16,
-    "r1m": -24.78,
-    "r3m": -55.82
+    "asOf": "2026-12-04",
+    "close": 3.4,
+    "r1w": -6.08,
+    "r1m": -28.12,
+    "r3m": -56.74
    }
   ],
   "listSource": "trillion",
-  "updatedAt": "2026-12-04T01:27:37.079Z"
+  "updatedAt": "2026-12-05T08:24:36.938Z"
  }
 }
