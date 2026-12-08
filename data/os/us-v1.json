@@ -2,7 +2,7 @@
  "schema": "crypto-options-data/us-bundle@1",
  "source": "Finnhub free, Tiingo free",
  "run": {
-  "runAt": "2026-12-08T02:32:57.876Z",
+  "runAt": "2026-12-08T15:54:01.895Z",
   "failed": []
  },
  "earnings": {
@@ -10,7 +10,7 @@
    "from": "2026-12-07",
    "to": "2026-12-11"
   },
-  "updatedAt": "2026-12-08T02:32:57.876Z",
+  "updatedAt": "2026-12-08T15:54:01.895Z",
   "items": [
    {
     "symbol": "COST",
@@ -39,9 +39,9 @@
     "date": "2026-12-08",
     "hour": "bmo",
     "epsEstimate": 0.6949,
-    "epsActual": null,
+    "epsActual": 0.81,
     "revenueEstimate": 7957435364,
-    "revenueActual": null,
+    "revenueActual": 7777000000,
     "quarters": 4,
     "beats": 3
    },
@@ -72,11 +72,11 @@
     "date": "2026-12-08",
     "hour": "bmo",
     "epsEstimate": 35.58,
-    "epsActual": null,
+    "epsActual": 37.51,
     "revenueEstimate": 4991924161,
-    "revenueActual": null,
+    "revenueActual": 4961540000,
     "quarters": 4,
-    "beats": 3
+    "beats": 4
    },
    {
     "symbol": "TOL",
@@ -105,11 +105,11 @@
     "date": "2026-12-08",
     "hour": "bmo",
     "epsEstimate": 1.2981,
-    "epsActual": null,
+    "epsActual": 1.42,
     "revenueEstimate": 3297254376,
-    "revenueActual": null,
-    "quarters": 2,
-    "beats": 1
+    "revenueActual": 3341000000,
+    "quarters": 3,
+    "beats": 2
    },
    {
     "symbol": "SNPS",
