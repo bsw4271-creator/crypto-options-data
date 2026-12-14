@@ -2,7 +2,7 @@
  "schema": "crypto-options-data/us-bundle@1",
  "source": "Finnhub free, Tiingo free",
  "run": {
-  "runAt": "2026-12-13T08:52:45.901Z",
+  "runAt": "2026-12-14T03:58:24.412Z",
   "failed": []
  },
  "earnings": {
@@ -10,15 +10,15 @@
    "from": "2026-12-14",
    "to": "2026-12-18"
   },
-  "updatedAt": "2026-12-13T08:52:45.901Z",
+  "updatedAt": "2026-12-14T03:58:24.412Z",
   "items": [
    {
     "symbol": "MU",
     "date": "2026-12-17",
     "hour": "amc",
-    "epsEstimate": 39.3915,
+    "epsEstimate": 39.3884,
     "epsActual": null,
-    "revenueEstimate": 63819965208,
+    "revenueEstimate": 63849053984,
     "revenueActual": null,
     "quarters": 4,
     "beats": 4
@@ -27,9 +27,9 @@
     "symbol": "ORCL",
     "date": "2026-12-14",
     "hour": "amc",
-    "epsEstimate": 1.9338,
+    "epsEstimate": 1.9322,
     "epsActual": null,
-    "revenueEstimate": 21747851113,
+    "revenueEstimate": 21741804991,
     "revenueActual": null,
     "quarters": 4,
     "beats": 4
@@ -38,9 +38,9 @@
     "symbol": "ACN",
     "date": "2026-12-17",
     "hour": "bmo",
-    "epsEstimate": 3.9896,
+    "epsEstimate": 3.9838,
     "epsActual": null,
-    "revenueEstimate": 19577876107,
+    "revenueEstimate": 19552155336,
     "revenueActual": null,
     "quarters": 4,
     "beats": 4
@@ -49,9 +49,9 @@
     "symbol": "NKE",
     "date": "2026-12-16",
     "hour": "amc",
-    "epsEstimate": 0.3801,
+    "epsEstimate": 0.3852,
     "epsActual": null,
-    "revenueEstimate": 11218942013,
+    "revenueEstimate": 11210844601,
     "revenueActual": null,
     "quarters": 4,
     "beats": 4
@@ -71,9 +71,9 @@
     "symbol": "LEN",
     "date": "2026-12-16",
     "hour": "amc",
-    "epsEstimate": 1.5028,
+    "epsEstimate": 1.4935,
     "epsActual": null,
-    "revenueEstimate": 8927871305,
+    "revenueEstimate": 8905113126,
     "revenueActual": null,
     "quarters": 4,
     "beats": 0
@@ -82,9 +82,9 @@
     "symbol": "KMX",
     "date": "2026-12-17",
     "hour": "bmo",
-    "epsEstimate": 0.4653,
+    "epsEstimate": 0.4592,
     "epsActual": null,
-    "revenueEstimate": 6679597710,
+    "revenueEstimate": 6701101105,
     "revenueActual": null,
     "quarters": 4,
     "beats": 4
@@ -93,9 +93,9 @@
     "symbol": "CCL",
     "date": "2026-12-18",
     "hour": "bmo",
-    "epsEstimate": 0.2214,
+    "epsEstimate": 0.224,
     "epsActual": null,
-    "revenueEstimate": 6457063320,
+    "revenueEstimate": 6460486563,
     "revenueActual": null,
     "quarters": 4,
     "beats": 4
@@ -104,9 +104,9 @@
     "symbol": "GIS",
     "date": "2026-12-15",
     "hour": null,
-    "epsEstimate": 0.9483,
+    "epsEstimate": 0.9441,
     "epsActual": null,
-    "revenueEstimate": 4757089839,
+    "revenueEstimate": 4756490717,
     "revenueActual": null,
     "quarters": 4,
     "beats": 3
@@ -115,9 +115,9 @@
     "symbol": "DRI",
     "date": "2026-12-18",
     "hour": "bmo",
-    "epsEstimate": 2.2831,
+    "epsEstimate": 2.283,
     "epsActual": null,
-    "revenueEstimate": 3304317010,
+    "revenueEstimate": 3304962672,
     "revenueActual": null,
     "quarters": 4,
     "beats": 0
@@ -179,14 +179,6 @@
     "r3m": -1.18
    },
    {
-    "symbol": "CORT",
-    "asOf": "2026-12-11",
-    "close": 74.55,
-    "r1w": 0.68,
-    "r1m": 0.03,
-    "r3m": -33.32
-   },
-   {
     "symbol": "XENE",
     "asOf": "2026-12-11",
     "close": 41.32,
@@ -219,6 +211,14 @@
     "r3m": -42.25
    },
    {
+    "symbol": "SVRA",
+    "asOf": "2026-12-11",
+    "close": 3.94,
+    "r1w": -11.86,
+    "r1m": -21.04,
+    "r3m": -26.22
+   },
+   {
     "symbol": "ABVX",
     "asOf": "2026-12-11",
     "close": 72,
@@ -244,6 +244,6 @@
    }
   ],
   "listSource": "trillion",
-  "updatedAt": "2026-12-13T08:52:45.901Z"
+  "updatedAt": "2026-12-14T03:58:24.412Z"
  }
 }
