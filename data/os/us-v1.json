@@ -2,7 +2,7 @@
  "schema": "crypto-options-data/us-bundle@1",
  "source": "Finnhub free, Tiingo free",
  "run": {
-  "runAt": "2026-12-18T05:52:56.502Z",
+  "runAt": "2026-12-18T15:18:28.595Z",
   "failed": []
  },
  "earnings": {
@@ -10,7 +10,7 @@
    "from": "2026-12-14",
    "to": "2026-12-18"
   },
-  "updatedAt": "2026-12-18T05:52:56.502Z",
+  "updatedAt": "2026-12-18T15:18:28.595Z",
   "items": [
    {
     "symbol": "MU",
@@ -94,9 +94,9 @@
     "date": "2026-12-18",
     "hour": "bmo",
     "epsEstimate": 0.224,
-    "epsActual": null,
+    "epsActual": 0.24,
     "revenueEstimate": 6460486563,
-    "revenueActual": null,
+    "revenueActual": 6463000000,
     "quarters": 4,
     "beats": 4
    },
@@ -116,9 +116,9 @@
     "date": "2026-12-18",
     "hour": "bmo",
     "epsEstimate": 2.283,
-    "epsActual": null,
+    "epsActual": 2.21,
     "revenueEstimate": 3304962672,
-    "revenueActual": null,
+    "revenueActual": 3287300000,
     "quarters": 4,
     "beats": 0
    }
