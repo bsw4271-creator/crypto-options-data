@@ -2,7 +2,7 @@
  "schema": "crypto-options-data/us-bundle@1",
  "source": "Finnhub free, Tiingo free",
  "run": {
-  "runAt": "2026-12-18T15:18:28.595Z",
+  "runAt": "2026-12-18T20:47:04.321Z",
   "failed": []
  },
  "earnings": {
@@ -10,7 +10,7 @@
    "from": "2026-12-14",
    "to": "2026-12-18"
   },
-  "updatedAt": "2026-12-18T15:18:28.595Z",
+  "updatedAt": "2026-12-18T20:47:04.321Z",
   "items": [
    {
     "symbol": "MU",
