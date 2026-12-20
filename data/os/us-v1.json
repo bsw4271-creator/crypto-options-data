@@ -2,12 +2,12 @@
  "schema": "crypto-options-data/us-bundle@1",
  "source": "Finnhub free, Tiingo free",
  "run": {
-  "runAt": "2026-12-20T20:16:55.516Z",
+  "runAt": "2026-12-20T23:49:39.956Z",
   "failed": [
    {
     "part": "earnings",
     "symbol": null,
-    "error": "The_operation_was_aborted_due_to_timeout"
+    "error": "NO_EARNINGS_THIS_WEEK"
    }
   ]
  },
