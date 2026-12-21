@@ -2,7 +2,7 @@
  "schema": "crypto-options-data/us-bundle@1",
  "source": "Finnhub free, Tiingo free",
  "run": {
-  "runAt": "2026-12-21T06:16:19.611Z",
+  "runAt": "2026-12-21T18:11:33.302Z",
   "failed": []
  },
  "earnings": {
@@ -10,7 +10,7 @@
    "from": "2026-12-21",
    "to": "2026-12-25"
   },
-  "updatedAt": "2026-12-21T06:16:19.611Z",
+  "updatedAt": "2026-12-21T18:11:33.302Z",
   "items": [
    {
     "symbol": "WS",
@@ -37,43 +37,21 @@
    {
     "symbol": "EBF",
     "date": "2026-12-21",
-    "hour": null,
+    "hour": "bmo",
     "epsEstimate": 0.404,
-    "epsActual": null,
+    "epsActual": 0.39,
     "revenueEstimate": 101909000,
-    "revenueActual": null,
+    "revenueActual": 100018000,
     "quarters": 4,
-    "beats": 1
-   },
-   {
-    "symbol": "OCC",
-    "date": "2026-12-21",
-    "hour": null,
-    "epsEstimate": 0.2222,
-    "epsActual": null,
-    "revenueEstimate": 25755000,
-    "revenueActual": null,
-    "quarters": 2,
-    "beats": 2
+    "beats": 0
    },
    {
     "symbol": "MSS",
     "date": "2026-12-21",
     "hour": null,
-    "epsEstimate": 0.202,
+    "epsEstimate": 0.5757,
     "epsActual": null,
-    "revenueEstimate": 22013960,
-    "revenueActual": null,
-    "quarters": 2,
-    "beats": 0
-   },
-   {
-    "symbol": "OPXS",
-    "date": "2026-12-21",
-    "hour": null,
-    "epsEstimate": 0.2754,
-    "epsActual": null,
-    "revenueEstimate": 14586000,
+    "revenueEstimate": 26314035,
     "revenueActual": null,
     "quarters": 2,
     "beats": 0
@@ -121,6 +99,28 @@
     "revenueActual": null,
     "quarters": 4,
     "beats": 3
+   },
+   {
+    "symbol": "TRCK",
+    "date": "2026-12-23",
+    "hour": null,
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "quarters": 0,
+    "beats": 0
+   },
+   {
+    "symbol": "CRZY",
+    "date": "2026-12-22",
+    "hour": null,
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "quarters": 0,
+    "beats": 0
    }
   ]
  },
