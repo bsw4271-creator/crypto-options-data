@@ -2,21 +2,15 @@
  "schema": "crypto-options-data/us-bundle@1",
  "source": "Finnhub free, Tiingo free",
  "run": {
-  "runAt": "2026-12-20T23:49:39.956Z",
-  "failed": [
-   {
-    "part": "earnings",
-    "symbol": null,
-    "error": "NO_EARNINGS_THIS_WEEK"
-   }
-  ]
+  "runAt": "2026-12-21T06:16:19.611Z",
+  "failed": []
  },
  "earnings": {
   "week": {
    "from": "2026-12-21",
    "to": "2026-12-25"
   },
-  "updatedAt": "2026-12-20T05:37:27.575Z",
+  "updatedAt": "2026-12-21T06:16:19.611Z",
   "items": [
    {
     "symbol": "WS",
@@ -250,6 +244,6 @@
    }
   ],
   "listSource": "trillion",
-  "updatedAt": "2026-12-20T05:37:27.575Z"
+  "updatedAt": "2026-12-21T06:16:19.611Z"
  }
 }
