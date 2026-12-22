@@ -2,7 +2,7 @@
  "schema": "crypto-options-data/us-bundle@1",
  "source": "Finnhub free, Tiingo free",
  "run": {
-  "runAt": "2026-12-21T18:11:33.302Z",
+  "runAt": "2026-12-22T02:23:29.037Z",
   "failed": []
  },
  "earnings": {
@@ -10,18 +10,29 @@
    "from": "2026-12-21",
    "to": "2026-12-25"
   },
-  "updatedAt": "2026-12-21T18:11:33.302Z",
+  "updatedAt": "2026-12-22T02:23:29.037Z",
   "items": [
    {
-    "symbol": "WS",
-    "date": "2026-12-23",
+    "symbol": "DRVN",
+    "date": "2026-12-21",
     "hour": null,
-    "epsEstimate": 1.0197,
+    "epsEstimate": 0.2817,
     "epsActual": null,
-    "revenueEstimate": 3030414500,
+    "revenueEstimate": 528263661,
     "revenueActual": null,
     "quarters": 4,
-    "beats": 0
+    "beats": 4
+   },
+   {
+    "symbol": "DAVA",
+    "date": "2026-12-21",
+    "hour": null,
+    "epsEstimate": 0.1302,
+    "epsActual": null,
+    "revenueEstimate": 184713503,
+    "revenueActual": null,
+    "quarters": 4,
+    "beats": 2
    },
    {
     "symbol": "EPAC",
@@ -46,204 +57,193 @@
     "beats": 0
    },
    {
+    "symbol": "WALD",
+    "date": "2026-12-22",
+    "hour": null,
+    "epsEstimate": -0.1734,
+    "epsActual": null,
+    "revenueEstimate": 75677880,
+    "revenueActual": null,
+    "quarters": 4,
+    "beats": 0
+   },
+   {
     "symbol": "MSS",
     "date": "2026-12-21",
     "hour": null,
-    "epsEstimate": 0.5757,
+    "epsEstimate": 0.202,
     "epsActual": null,
-    "revenueEstimate": 26314035,
+    "revenueEstimate": 22013960,
     "revenueActual": null,
     "quarters": 2,
     "beats": 0
    },
    {
-    "symbol": "CTXR",
+    "symbol": "ZENA",
     "date": "2026-12-21",
-    "hour": "amc",
-    "epsEstimate": -0.4182,
+    "hour": null,
+    "epsEstimate": -0.2295,
     "epsActual": null,
-    "revenueEstimate": 3003900,
+    "revenueEstimate": 13243680,
     "revenueActual": null,
     "quarters": 4,
     "beats": 0
    },
    {
-    "symbol": "ENGN",
-    "date": "2026-12-22",
+    "symbol": "SNYR",
+    "date": "2026-12-21",
     "hour": null,
-    "epsEstimate": -0.472,
+    "epsEstimate": 0.0102,
     "epsActual": null,
-    "revenueEstimate": 0,
+    "revenueEstimate": 9559440,
+    "revenueActual": null,
+    "quarters": 4,
+    "beats": 1
+   },
+   {
+    "symbol": "AREC",
+    "date": "2026-12-21",
+    "hour": null,
+    "epsEstimate": -0.0782,
+    "epsActual": null,
+    "revenueEstimate": 3399996,
+    "revenueActual": null,
+    "quarters": 4,
+    "beats": 4
+   },
+   {
+    "symbol": "CTOR",
+    "date": "2026-12-21",
+    "hour": null,
+    "epsEstimate": -0.0714,
+    "epsActual": null,
+    "revenueEstimate": 3351720,
     "revenueActual": null,
     "quarters": 4,
     "beats": 2
-   },
-   {
-    "symbol": "AFB",
-    "date": "2026-12-24",
-    "hour": null,
-    "epsEstimate": null,
-    "epsActual": null,
-    "revenueEstimate": null,
-    "revenueActual": null,
-    "quarters": 0,
-    "beats": 0
-   },
-   {
-    "symbol": "MLEC",
-    "date": "2026-12-23",
-    "hour": "bmo",
-    "epsEstimate": null,
-    "epsActual": null,
-    "revenueEstimate": null,
-    "revenueActual": null,
-    "quarters": 4,
-    "beats": 3
-   },
-   {
-    "symbol": "TRCK",
-    "date": "2026-12-23",
-    "hour": null,
-    "epsEstimate": null,
-    "epsActual": null,
-    "revenueEstimate": null,
-    "revenueActual": null,
-    "quarters": 0,
-    "beats": 0
-   },
-   {
-    "symbol": "CRZY",
-    "date": "2026-12-22",
-    "hour": null,
-    "epsEstimate": null,
-    "epsActual": null,
-    "revenueEstimate": null,
-    "revenueActual": null,
-    "quarters": 0,
-    "beats": 0
    }
   ]
  },
  "bio": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "xbi": {
-   "asOf": "2026-12-18",
-   "close": 158.43,
-   "r1w": 1.34,
-   "r1m": 9.23,
-   "r3m": 0.13
+   "asOf": "2026-12-21",
+   "close": 158.12,
+   "r1w": 1.43,
+   "r1m": 9.71,
+   "r3m": -2.32
   },
   "spy": {
-   "asOf": "2026-12-18",
-   "close": 727.39,
-   "r1w": 3.46,
-   "r1m": -0.06,
-   "r3m": -5.66
+   "asOf": "2026-12-21",
+   "close": 731.48,
+   "r1w": 5.22,
+   "r1m": 2.51,
+   "r3m": -5.11
   },
   "relative": {
-   "r1w": -2.12,
-   "r1m": 9.29,
-   "r3m": 5.79
+   "r1w": -3.79,
+   "r1m": 7.2,
+   "r3m": 2.79
   },
   "stocks": [
    {
     "symbol": "XENE",
-    "asOf": "2026-12-18",
-    "close": 52.14,
-    "r1w": 26.19,
-    "r1m": 38.12,
-    "r3m": 33.73
+    "asOf": "2026-12-21",
+    "close": 51.53,
+    "r1w": 24.17,
+    "r1m": 37.19,
+    "r3m": 31.82
    },
    {
     "symbol": "ORKA",
-    "asOf": "2026-12-18",
-    "close": 119.61,
-    "r1w": 27.15,
-    "r1m": 24.93,
-    "r3m": 28.09
-   },
-   {
-    "symbol": "HELP",
-    "asOf": "2026-12-18",
-    "close": 8.13,
-    "r1w": 3.44,
-    "r1m": 18,
-    "r3m": -40.48
-   },
-   {
-    "symbol": "PEPG",
-    "asOf": "2026-12-18",
-    "close": 4.41,
-    "r1w": -7.16,
-    "r1m": 15.14,
-    "r3m": 55.28
-   },
-   {
-    "symbol": "LQDA",
-    "asOf": "2026-12-18",
-    "close": 64.38,
-    "r1w": 5.58,
-    "r1m": 14.15,
-    "r3m": -3.09
+    "asOf": "2026-12-21",
+    "close": 118.08,
+    "r1w": 7.96,
+    "r1m": 21.02,
+    "r3m": 24.89
    },
    {
     "symbol": "MDGL",
-    "asOf": "2026-12-18",
-    "close": 454.33,
-    "r1w": -3.7,
-    "r1m": 14.13,
-    "r3m": -12.96
+    "asOf": "2026-12-21",
+    "close": 459.97,
+    "r1w": -0.12,
+    "r1m": 15.94,
+    "r3m": -11.34
    },
    {
-    "symbol": "IMVT",
-    "asOf": "2026-12-18",
-    "close": 35.6,
-    "r1w": 3.67,
-    "r1m": 7.33,
-    "r3m": -4.25
+    "symbol": "HELP",
+    "asOf": "2026-12-21",
+    "close": 7.75,
+    "r1w": -3.49,
+    "r1m": 14.31,
+    "r3m": -43.47
    },
    {
-    "symbol": "VIR",
-    "asOf": "2026-12-18",
-    "close": 9.33,
-    "r1w": -6.7,
-    "r1m": 1.97,
-    "r3m": -14.25
+    "symbol": "LQDA",
+    "asOf": "2026-12-21",
+    "close": 64.41,
+    "r1w": -2.39,
+    "r1m": 13.74,
+    "r3m": -6.16
    },
    {
-    "symbol": "GMAB",
-    "asOf": "2026-12-18",
-    "close": 51.6,
-    "r1w": -7.43,
-    "r1m": 1.24,
-    "r3m": 48.75
+    "symbol": "PEPG",
+    "asOf": "2026-12-21",
+    "close": 4.38,
+    "r1w": -13.1,
+    "r1m": 11.45,
+    "r3m": 46.98
    },
    {
     "symbol": "DERM",
-    "asOf": "2026-12-18",
-    "close": 3.71,
-    "r1w": 9.76,
-    "r1m": 0.54,
-    "r3m": -46.92
+    "asOf": "2026-12-21",
+    "close": 3.92,
+    "r1w": 16.67,
+    "r1m": 10.42,
+    "r3m": -45.93
+   },
+   {
+    "symbol": "IMVT",
+    "asOf": "2026-12-21",
+    "close": 35.08,
+    "r1w": -0.26,
+    "r1m": 7.87,
+    "r3m": -5.93
+   },
+   {
+    "symbol": "VIR",
+    "asOf": "2026-12-21",
+    "close": 9.24,
+    "r1w": -6.1,
+    "r1m": 4.17,
+    "r3m": -19.65
+   },
+   {
+    "symbol": "GMAB",
+    "asOf": "2026-12-21",
+    "close": 52.48,
+    "r1w": -0.79,
+    "r1m": 2.2,
+    "r3m": 49.01
    },
    {
     "symbol": "ABVX",
-    "asOf": "2026-12-18",
-    "close": 77.05,
-    "r1w": 7.01,
-    "r1m": -8.09,
-    "r3m": -25.52
+    "asOf": "2026-12-21",
+    "close": 76.04,
+    "r1w": 6.69,
+    "r1m": -5.72,
+    "r3m": -22.64
    },
    {
     "symbol": "RZLT",
-    "asOf": "2026-12-18",
-    "close": 3.78,
-    "r1w": -10,
-    "r1m": -11.06,
-    "r3m": -3.32
+    "asOf": "2026-12-21",
+    "close": 3.65,
+    "r1w": -11.19,
+    "r1m": -13.1,
+    "r3m": -9.65
    }
   ],
   "listSource": "trillion",
-  "updatedAt": "2026-12-21T06:16:19.611Z"
+  "updatedAt": "2026-12-22T02:23:29.037Z"
  }
 }
