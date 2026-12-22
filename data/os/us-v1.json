@@ -2,7 +2,7 @@
  "schema": "crypto-options-data/us-bundle@1",
  "source": "Finnhub free, Tiingo free",
  "run": {
-  "runAt": "2026-12-22T02:23:29.037Z",
+  "runAt": "2026-12-22T12:03:26.846Z",
   "failed": []
  },
  "earnings": {
@@ -10,7 +10,7 @@
    "from": "2026-12-21",
    "to": "2026-12-25"
   },
-  "updatedAt": "2026-12-22T02:23:29.037Z",
+  "updatedAt": "2026-12-22T12:03:26.846Z",
   "items": [
    {
     "symbol": "DRVN",
