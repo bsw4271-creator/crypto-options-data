@@ -2,125 +2,125 @@
  "schema": "crypto-options-data/us-bundle@1",
  "source": "Finnhub free, Tiingo free",
  "run": {
-  "runAt": "2026-12-26T00:32:51.738Z",
+  "runAt": "2026-12-26T06:37:27.301Z",
   "failed": []
  },
  "earnings": {
   "week": {
-   "from": "2026-12-21",
-   "to": "2026-12-25"
+   "from": "2026-12-28",
+   "to": "2027-01-01"
   },
-  "updatedAt": "2026-12-26T00:32:51.738Z",
+  "updatedAt": "2026-12-26T06:37:27.301Z",
   "items": [
    {
-    "symbol": "DRVN",
-    "date": "2026-12-21",
+    "symbol": "MODV",
+    "date": "2026-12-28",
     "hour": null,
-    "epsEstimate": 0.2817,
+    "epsEstimate": -0.2652,
     "epsActual": null,
-    "revenueEstimate": 528263661,
-    "revenueActual": null,
-    "quarters": 4,
-    "beats": 4
-   },
-   {
-    "symbol": "DAVA",
-    "date": "2026-12-21",
-    "hour": null,
-    "epsEstimate": 0.1302,
-    "epsActual": null,
-    "revenueEstimate": 184713503,
-    "revenueActual": null,
-    "quarters": 4,
-    "beats": 2
-   },
-   {
-    "symbol": "EPAC",
-    "date": "2026-12-22",
-    "hour": null,
-    "epsEstimate": 0.3502,
-    "epsActual": null,
-    "revenueEstimate": 170217600,
-    "revenueActual": null,
-    "quarters": 4,
-    "beats": 2
-   },
-   {
-    "symbol": "EBF",
-    "date": "2026-12-21",
-    "hour": "bmo",
-    "epsEstimate": 0.404,
-    "epsActual": 0.39,
-    "revenueEstimate": 101909000,
-    "revenueActual": 100018000,
-    "quarters": 4,
-    "beats": 0
-   },
-   {
-    "symbol": "WALD",
-    "date": "2026-12-22",
-    "hour": null,
-    "epsEstimate": -0.1734,
-    "epsActual": null,
-    "revenueEstimate": 75677880,
-    "revenueActual": null,
-    "quarters": 4,
-    "beats": 0
-   },
-   {
-    "symbol": "MSS",
-    "date": "2026-12-21",
-    "hour": null,
-    "epsEstimate": 0.202,
-    "epsActual": null,
-    "revenueEstimate": 22013960,
-    "revenueActual": null,
-    "quarters": 2,
-    "beats": 0
-   },
-   {
-    "symbol": "ZENA",
-    "date": "2026-12-21",
-    "hour": null,
-    "epsEstimate": -0.2295,
-    "epsActual": null,
-    "revenueEstimate": 13243680,
-    "revenueActual": null,
-    "quarters": 4,
-    "beats": 0
-   },
-   {
-    "symbol": "SNYR",
-    "date": "2026-12-21",
-    "hour": null,
-    "epsEstimate": 0.0102,
-    "epsActual": null,
-    "revenueEstimate": 9559440,
+    "revenueEstimate": 691031640,
     "revenueActual": null,
     "quarters": 4,
     "beats": 1
    },
    {
-    "symbol": "AREC",
-    "date": "2026-12-21",
+    "symbol": "DVLT",
+    "date": "2026-12-30",
     "hour": null,
-    "epsEstimate": -0.0782,
+    "epsEstimate": -0.0306,
     "epsActual": null,
-    "revenueEstimate": 3399996,
+    "revenueEstimate": 17085000,
     "revenueActual": null,
     "quarters": 4,
-    "beats": 4
+    "beats": 1
    },
    {
-    "symbol": "CTOR",
-    "date": "2026-12-21",
+    "symbol": "TAYD",
+    "date": "2026-12-29",
     "hour": null,
-    "epsEstimate": -0.0714,
+    "epsEstimate": 0.9384,
     "epsActual": null,
-    "revenueEstimate": 3351720,
+    "revenueEstimate": 14280000,
     "revenueActual": null,
     "quarters": 4,
     "beats": 2
+   },
+   {
+    "symbol": "NBH",
+    "date": "2027-01-01",
+    "hour": null,
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "quarters": 0,
+    "beats": 0
+   },
+   {
+    "symbol": "BRW",
+    "date": "2026-12-31",
+    "hour": null,
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "quarters": 0,
+    "beats": 0
+   },
+   {
+    "symbol": "OWPC",
+    "date": "2026-12-31",
+    "hour": null,
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "quarters": 0,
+    "beats": 0
+   },
+   {
+    "symbol": "SABA",
+    "date": "2026-12-31",
+    "hour": null,
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "quarters": 0,
+    "beats": 0
+   },
+   {
+    "symbol": "NIPG",
+    "date": "2026-12-30",
+    "hour": null,
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "quarters": 2,
+    "beats": 1
+   },
+   {
+    "symbol": "SJ",
+    "date": "2026-12-30",
+    "hour": null,
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "quarters": 0,
+    "beats": 0
+   },
+   {
+    "symbol": "YMT",
+    "date": "2026-12-30",
+    "hour": null,
+    "epsEstimate": null,
+    "epsActual": null,
+    "revenueEstimate": null,
+    "revenueActual": null,
+    "quarters": 0,
+    "beats": 0
    }
   ]
  },
